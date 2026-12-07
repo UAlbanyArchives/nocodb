@@ -9,6 +9,12 @@ services:
       NC_BACKEND_URL: "https://process.archives.albany.edu/nocodb"
       NC_AUTH_JWT_SECRET: ${NC_AUTH_JWT_SECRET}
       NC_LOG_LEVEL: info
+      # SMTP configuration
+      NC_SMTP_FROM: "no-reply@albany.edu"
+      NC_SMTP_HOST:  ${NC_SMTP_HOST}
+      NC_SMTP_PORT: ${NC_SMTP_PORT}
+      NC_SMTP_SECURE: ${NC_SMTP_SECURE}
+      NC_SMTP_IGNORE_TLS: ${NC_SMTP_IGNORE_TLS}
     volumes:
       - ./nc_data:/usr/app/data
     restart: always
